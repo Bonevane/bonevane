@@ -9,7 +9,7 @@
 <a href="https://youtube.com/@bonevane"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-youtube-dark.svg"><img height="34" src="assets/link-youtube-light.svg" alt="YouTube"></picture></a>
 <a href="https://bonevane.itch.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-itchio-dark.svg"><img height="34" src="assets/link-itchio-light.svg" alt="Itch.io"></picture></a>
 <a href="https://instagram.com/rafay_ahmad44"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-instagram-dark.svg"><img height="34" src="assets/link-instagram-light.svg" alt="Instagram"></picture></a>
-<a href="https://x.com/Bonevane_YT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-x-dark.svg"><img height="34" src="assets/link-x-light.svg" alt="X"></picture></a>
+<a href="https://x.com/Bonevane_"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-x-dark.svg"><img height="34" src="assets/link-x-light.svg" alt="X"></picture></a>
 <a href="https://discord.com/users/bonevane"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-discord-dark.svg"><img height="34" src="assets/link-discord-light.svg" alt="Discord"></picture></a>
 </p>
 
